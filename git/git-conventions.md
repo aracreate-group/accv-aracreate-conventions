@@ -2,8 +2,8 @@
 
 **What this is.** How a commit message is written — the format release tooling
 parses, and the rules about what may appear in one. Nothing here depends on where
-the repo is hosted: it holds on GitLab, on GitHub, and on a bare remote with no
-tracker at all.
+the repo is hosted: it holds on GitLab, on Forgejo, on GitHub, and on a bare
+remote with no tracker at all.
 
 **Why it exists.** Commit format is the one convention that has to be identical
 everywhere. semantic-release reads commit messages to decide version bumps and
@@ -21,6 +21,7 @@ years.
 | [repo](../repo/readme.md) | What a repo *contains* — structure, headers, naming, versioning |
 | **This document** | What a commit message looks like |
 | [gitlab-conventions](gitlab-conventions.md) | How work is *tracked and reviewed* on GitLab |
+| [forgejo-conventions](forgejo-conventions.md) | How work is *tracked and reviewed* on Forgejo |
 
 ## Contents
 

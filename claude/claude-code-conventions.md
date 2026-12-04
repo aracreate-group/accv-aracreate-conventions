@@ -99,8 +99,8 @@ session ran from.
 
 `.session/backlog.md` is the local, short list of what is still to be done in a
 repo and no open session owns. It is a working file, never committed: where a
-repo is tracked on GitLab or GitHub, its work items are the record, and the
-backlog is the quick local version.
+repo is tracked on GitLab, Forgejo or GitHub, its work items are the record,
+and the backlog is the quick local version.
 
 It follows the [backlog template](templates/claude-template-backlog.md).
 
