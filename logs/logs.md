@@ -17,3 +17,4 @@ in [repo §5](../repo/readme.md#5-logs), and each log starts from the
 | [log-2026-11-02](log-2026-11-02.md) | Repo renamed to accv-aracreate-conventions |
 | [log-2026-11-13](log-2026-11-13.md) | Claude Code, drive, repo and GitLab conventions published; session files move from wip/ to a gitignored .session/ |
 | [log-2026-11-19](log-2026-11-19.md) | Claude Code, repo and drive conventions published; todo list becomes a flat backlog, handoff an index |
+| [log-2026-12-04](log-2026-12-04.md) | Forgejo convention added: issues, parent and child issues, pull requests, labels and merging |
